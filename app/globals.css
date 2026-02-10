@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-fcc-primary: #074789;
+  --color-fcc-primary-dark: #053a6d;
+  --color-fcc-muted: #64748b;
+  --color-fcc-light: #f8fafc;
+  --color-fcc-hero-subtitle: #475569;
+  --radius-hero-image: 1rem;
+  --spacing-section: 5rem;
+  --container-max: 72rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --spacing-section: 6rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-neutral-800 antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Geist: variable style for headings (weight 100–900) */
+.geist {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+@layer utilities {
+  .container-narrow {
+    @apply mx-auto w-full max-w-[var(--container-max)] px-5 md:px-8;
+  }
+}
